@@ -1,0 +1,46 @@
+/** uganda pearl of africa**/
+#id1{
+    color:orange;
+    text-align:center;
+    border: 1px solid black;
+    background-color: black;
+    height:90px;
+    font-size: 50px;
+}
+
+#id2{
+    font-size: 20px;
+}
+
+
+.container1{
+    display: flex;
+}
+
+#id3{
+    font-size: 20px;
+}
+
+.container1 p{
+    margin-left:50px;
+}
+
+.container1 img{
+    height:200px;
+    margin-left:50px;
+}
+
+
+/**Why Uganda is called the Pearl of Africa **/
+#id4{
+    color:#712E1E;
+    text-align: center;
+}
+
+.container2 img{
+    height:200px;
+    width:200px;
+    margin-left:50px;
+}
+
+
